@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+    <title>Loja WA</title>
+  </head>
+  <body>
+    <!-- navbar -->
+     <nav class="navbar navbar-expand-lg bg-light">
+      <div class="container-fluid">
+        <a href="index.html" class="navbar-brand">Loja WA</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collaspe navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a href="index.html" class="nav-link active" aria-current="page">Início</a>
+            </li>
+            <li class="nav-item">
+              <a href="produtos.html" class="nav-link">Gerenciar Produtos</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <a href="login.html" class="btn btn-secondary btn-sm mx-4" type="button">Sair</a>
+     </nav>
+    <!-- navbar -->
+
+    <!-- listagem de produtos -->
+    <div class="container">
+      <h6 class="mt-5 fw-bold">Produtos:</h6>
+      <div class="row g-3 row-cols-1 row-cols-sm-2 row-cols-md-4">
+        <div class="col">
+          <div class="card mw-18">
+              <img src="assets/placeholder-image.png" class="card-img-top" alt="imagem-do-produto-bicicleta">
+              <div class="card-body rounded-1 bg-light">
+                <h5 class="card-title">Bicicleta</h5>
+                <p class="card-text text-muted">R$ 1.000,00</p>
+                <a href="#" class="btn btn-primary w-100">Adicionar ao carrinho</a>
+              </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card mw-18";">
+              <img src="assets/placeholder-image.png" class="card-img-top" alt="imagem-do-produto-echo-dot">
+              <div class="card-body rounded-1 bg-light">
+                <h5 class="card-title">Echo dot</h5>
+                <p class="card-text text-muted">R$ 600,00</p>
+                <a href="#" class="btn btn-primary w-100">Adicionar ao carrinho</a>
+              </div>
+          </div>
+        </div>
+        <div class="col">
+            <div class="card mw-18";">
+              <img src="assets/placeholder-image.png" class="card-img-top" alt="imagem-do-produto-celular">
+              <div class="card-body rounded-1 bg-light">
+                <h5 class="card-title">Celular</h5>
+                <p class="card-text text-muted">R$ 1.500,00</p>
+                <a href="#" class="btn btn-primary w-100">Adicionar ao carrinho</a>
+              </div>
+          </div>
+        </div>
+        <div class="col">
+            <div class="card mw-18";">
+              <img src="assets/placeholder-image.png" class="card-img-top" alt="imagem-do-produto-umidificador">
+              <div class="card-body rounded-1 bg-light">
+                <h5 class="card-title">Umidificador</h5>
+                <p class="card-text text-muted">R$ 100,00</p>
+                <a href="#" class="btn btn-secondary w-100 disabled" >Indisponível</a>
+              </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- listagem de produtos -->
+  </body>
+</html>
